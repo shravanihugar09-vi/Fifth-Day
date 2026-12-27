@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+        }
+        header{
+            background-color:rgb(0, 0, 0);
+            width: 100%;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            gap:20px;
+            background-color:gray;
+            padding: 10px;
+            width: 100%;
+            
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+        }
+        .container{
+            display: flex;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            width: 100%;
+            padding: 20px;
+        }
+        .card{
+            width: 200%;
+            background-color: aqua;
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        .img{
+            padding: 20px;
+            box-shadow: 3px 3px 7px grey;
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        h3{
+            font-size: 20px;
+        }
+        .footer{
+            width: 100%;
+            background-color: black;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        @media(min-width:600px){
+            .container{
+                grid-template-columns: 1fr;
+            }
+        }
+        @media(min-width:900px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+   <header>
+    <h1>WelCome To My Responsive Web Design</h1>
+    <p>The Responsive Web Design(RWD) will open Mobile(📲),Tab(💻) And Desktop(🖥️)</p>
+    </header> 
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Service</a>
+        <a href="">Contact</a>
+        
+    </nav>
+    <main>
+        <div class="container">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0hy-kg-EAtyIszUqtrOdhUqFQABevwOnh-tqNtft9lQ&s=10"width="300"height=300>
+                <h3>Model: Seam XVIII OG</h3>
+                <p>Model: Seam XVIII OG</p>
+                <p>Colour: Test Red Pitch Brown</p>
+                <p>Style: Cricket-inspired lifestyle sneaker</p>
+                <p>Comfort: Soft lining and cushioned midsole</p>
+                <p>Price: ₹6,999</p>
+                <p>Origin: India</p>
+                
+                
+            </div>
+             <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSkkMSa6nJ205t3W9kzqcuWxf6hJP6lGA3w8NEET4HQQ&s=10" width="300"height=300>
+                <h3>ONE8 Cover Drive 18 Pro</h3>
+                <p>Colour: Jersey White Sonic Blue Classic Black</p>
+                <p>Price: ₹13,999</p>
+                <p>Type: Professional cricket batting shoes</p>
+                <p>Designed for grip, stability and quick movement</p>
+             </div>
+              <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7TtqbL7kK4TnCg2a37Mtb2ia1VfpRZN8i7t2J4Bojkw&s"width="300"height=300>
+                <h3>Grayscale</h3>
+                <p>The Grayscale is pleasent🩶</p>
+              </div>
+              <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWW2okzHzGEThP8Vv04a6Jh4Xc6bjCa0-5fh23n3hxvw&s=10"width="300"height=300>
+                <h3>Grayscale</h3>
+                <p>The Grayscale is pleasent🩶</p>
+              </div>
+            </div>
+
+        </div>
+    </main>
+    <footer class="footer">
+        <p>@copy right reserved for KLE Campus</p>
+    </footer>
+</body>
+</html>
